@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I'm Eleanor 👋 
 
-<!--
-**Eleanor-B/Eleanor-B** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product Designer exploring and experimenting.
+USing this space to test out ideas and run AI experiments — I like to learn by making things. This is where I share prototypes, experiments, and the occasional happy accident.
 
-Here are some ideas to get you started:
+What you'll find here
+🧪 Prototypes & experiments — rough ideas, quick tests, and works-in-progress
+🤖 AI + design explorations — playing with AI tools to push what's possible in UX and UI
+🛠️ Design-to-dev experiments — bridging the gap between design intent and what gets built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A little about me
+I'm not an engineer — I'm a product designer who likes to get in to the details. I believe the best way to understand a problem is to build something, break it, and learn from it.
+Always happy to connect with other curious people. ✌️
